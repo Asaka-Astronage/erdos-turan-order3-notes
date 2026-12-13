@@ -2,6 +2,10 @@
 
 Research notes, proofs, and reproducible finite computations on finite-field $h=3$ sumset cores in $\mathbb{F}_p^3$, prime-power polynomial stage obstructions, and moment-relaxation limits for the order-3 Erdős–Turán conjecture.
 
+## Lattice-cell variance estimate
+
+A different rounding cell gives an asymptotic variance upper estimate below 157.148969 for $3p$ points without a plane cap. The rational certificate sums 15,625 frequencies. [Proof draft and replay](cell-rounding/README.md)
+
 ## Summary of Results
 
 1. **Asymptotic $3p$-point triple-variance bracket tightened to $[109,\, 157.507875]$** (previously $[109, 159]$):
